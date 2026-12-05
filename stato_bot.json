@@ -1913,7 +1913,13 @@
       "symbol": "BTW/USDT",
       "amount": 0.004503292514985849,
       "prezzo_acquisto": 2.9283,
-      "quando": "2026-12-05T06:08:18.065130"
+      "quando": "2026-12-05T06:08:18.065130",
+      "ultimo_prezzo": 3.0254,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.14254539859573015,
+      "prezzo_breakeven_vendita": -9.311233333333318,
+      "perdita_attuale_pct": 3.32,
+      "ultima_verifica": "2026-12-05T15:37:23.654167"
     }
   ],
   "fear_greed": {
