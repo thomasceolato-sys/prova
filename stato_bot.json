@@ -1,5 +1,5 @@
 {
-  "balance": 0.011090415191235171,
+  "balance": 0.0,
   "trades": [
     {
       "tipo": "ACQUISTO",
@@ -1908,161 +1908,174 @@
       "prezzo": 2.4652,
       "quando": "2026-12-05T22:28:56.262148",
       "motivo": "STOP-LOSS (-15.81%)"
+    },
+    {
+      "tipo": "ACQUISTO",
+      "symbol": "STRK/USDT",
+      "prezzo": 0.06463,
+      "quando": "2026-12-06T03:25:48.326424"
     }
   ],
   "market_breadth": {
-    "rialziste": 0,
+    "rialziste": 1,
     "analizzate": 20,
-    "quando": "2026-12-05T22:29:02.457692"
+    "quando": "2026-12-06T03:25:48.078896"
   },
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "STRK/USDT",
+      "amount": 0.17142696543468874,
+      "prezzo_acquisto": 0.06463,
+      "quando": "2026-12-06T03:25:48.326387"
+    }
+  ],
   "fear_greed": {
-    "valore": 9,
+    "valore": 8,
     "classificazione": "Extreme Fear"
   },
   "ultima_scansione": {
     "coins": [
       {
+        "symbol": "STRK/USDT",
+        "trend": 1,
+        "momentum": 0.24669933541674915,
+        "prezzo": 0.06463,
+        "breakeven": -0.28811333333333333
+      },
+      {
         "symbol": "USDC/USDT",
         "trend": -1,
-        "momentum": -8.618427176008621e-05,
-        "prezzo": 1.00108,
-        "breakeven": 1.0045433333333336
+        "momentum": -0.00016139041840286804,
+        "prezzo": 1.00097,
+        "breakeven": 1.0066133333333331
       },
       {
         "symbol": "FDUSD/USDT",
         "trend": -1,
-        "momentum": -0.0008755950523846644,
-        "prezzo": 0.9958,
-        "breakeven": 1.024799999999997
-      },
-      {
-        "symbol": "HYPE/USDT",
-        "trend": -1,
-        "momentum": -0.04062471329899476,
-        "prezzo": 59.39,
-        "breakeven": 138.12666666666578
-      },
-      {
-        "symbol": "TRX/USDT",
-        "trend": -1,
-        "momentum": -0.04461436007314337,
-        "prezzo": 0.2553,
-        "breakeven": 0.6469866666666652
-      },
-      {
-        "symbol": "XRP/USDT",
-        "trend": -1,
-        "momentum": -0.05549741047228659,
-        "prezzo": 0.7407,
-        "breakeven": 2.0607333333333298
+        "momentum": -0.0003572327044026216,
+        "prezzo": 0.9951,
+        "breakeven": 1.003499999999993
       },
       {
         "symbol": "PEPE/USDT",
         "trend": -1,
-        "momentum": -0.0596201763984654,
-        "prezzo": 3.008e-06,
-        "breakeven": 8.369333333333358e-06
+        "momentum": -0.02949343739386963,
+        "prezzo": 3.054e-06,
+        "breakeven": 5.4756666666666445e-06
       },
       {
-        "symbol": "ZEC/USDT",
+        "symbol": "HYPE/USDT",
         "trend": -1,
-        "momentum": -0.06538398958115355,
-        "prezzo": 852.12,
-        "breakeven": 2696.3100000000018
+        "momentum": -0.03116266763679663,
+        "prezzo": 61.3,
+        "breakeven": 119.24000000000015
+      },
+      {
+        "symbol": "TRX/USDT",
+        "trend": -1,
+        "momentum": -0.037882486521430205,
+        "prezzo": 0.2575,
+        "breakeven": 0.580553333333331
+      },
+      {
+        "symbol": "XRP/USDT",
+        "trend": -1,
+        "momentum": -0.039261702894576075,
+        "prezzo": 0.7495,
+        "breakeven": 1.6904333333333321
       },
       {
         "symbol": "SUI/USDT",
         "trend": -1,
-        "momentum": -0.06645212190278388,
-        "prezzo": 0.5643,
-        "breakeven": 1.7923000000000002
+        "momentum": -0.04968767551129435,
+        "prezzo": 0.5721,
+        "breakeven": 1.4844333333333302
       },
       {
         "symbol": "UNI/USDT",
         "trend": -1,
-        "momentum": -0.0678612561137951,
-        "prezzo": 3.792,
-        "breakeven": 12.311000000000012
+        "momentum": -0.0504472908407035,
+        "prezzo": 3.853,
+        "breakeven": 10.033666666666674
       },
       {
         "symbol": "ADA/USDT",
         "trend": -1,
-        "momentum": -0.06879494385932865,
-        "prezzo": 0.12225,
-        "breakeven": 0.40025333333333274
+        "momentum": -0.05222310331561533,
+        "prezzo": 0.12321,
+        "breakeven": 0.3325233333333344
       },
       {
-        "symbol": "LINK/USDT",
+        "symbol": "ZEC/USDT",
         "trend": -1,
-        "momentum": -0.07203133349710915,
-        "prezzo": 7.35,
-        "breakeven": 25.508666666666706
-      },
-      {
-        "symbol": "ETH/USDT",
-        "trend": -1,
-        "momentum": -0.07658118186783427,
-        "prezzo": 1343.79,
-        "breakeven": 4967.799999999992
-      },
-      {
-        "symbol": "BNB/USDT",
-        "trend": -1,
-        "momentum": -0.07852787587266302,
-        "prezzo": 429.5,
-        "breakeven": 1587.0333333333315
+        "momentum": -0.05648925599318811,
+        "prezzo": 826.25,
+        "breakeven": 2384.5766666666646
       },
       {
         "symbol": "SOL/USDT",
         "trend": -1,
-        "momentum": -0.08008018947945374,
-        "prezzo": 57.11,
-        "breakeven": 211.1933333333332
+        "momentum": -0.05919605536838052,
+        "prezzo": 59.34,
+        "breakeven": 169.35333333333352
+      },
+      {
+        "symbol": "BNB/USDT",
+        "trend": -1,
+        "momentum": -0.0633818221590287,
+        "prezzo": 443.0,
+        "breakeven": 1366.4666666666667
+      },
+      {
+        "symbol": "ETH/USDT",
+        "trend": -1,
+        "momentum": -0.06781680849916877,
+        "prezzo": 1402.14,
+        "breakeven": 4542.790000000006
       },
       {
         "symbol": "BTC/USDT",
         "trend": -1,
-        "momentum": -0.08122268371759718,
-        "prezzo": 43759.7,
-        "breakeven": 166489.56666666642
-      },
-      {
-        "symbol": "LTC/USDT",
-        "trend": -1,
-        "momentum": -0.08746990081074514,
-        "prezzo": 32.99,
-        "breakeven": 135.09333333333367
+        "momentum": -0.06816769985695237,
+        "prezzo": 44488.9,
+        "breakeven": 146514.9999999995
       },
       {
         "symbol": "NEAR/USDT",
         "trend": -1,
-        "momentum": -0.09454701023463973,
-        "prezzo": 2.834,
-        "breakeven": 11.869666666666657
+        "momentum": -0.07323466860496426,
+        "prezzo": 2.857,
+        "breakeven": 9.717333333333348
+      },
+      {
+        "symbol": "LTC/USDT",
+        "trend": -1,
+        "momentum": -0.07846746236971967,
+        "prezzo": 33.22,
+        "breakeven": 123.35
       },
       {
         "symbol": "DOGE/USDT",
         "trend": -1,
-        "momentum": -0.11061419557479439,
-        "prezzo": 0.04497,
-        "breakeven": 0.2227433333333335
+        "momentum": -0.0942898909346303,
+        "prezzo": 0.04578,
+        "breakeven": 0.19345666666666664
       },
       {
         "symbol": "MNT/USDT",
         "trend": -1,
-        "momentum": -0.12627702542171537,
-        "prezzo": 0.2669,
-        "breakeven": 1.5237000000000005
+        "momentum": -0.11429801609644633,
+        "prezzo": 0.2665,
+        "breakeven": 1.4401333333333335
       },
       {
         "symbol": "EVAA/USDT",
         "trend": -1,
-        "momentum": -0.5721753901495195,
-        "prezzo": 0.4801,
-        "breakeven": 24.212133333333327
+        "momentum": -0.5353357311510992,
+        "prezzo": 0.4036,
+        "breakeven": 18.74286666666666
       }
     ],
-    "quando": "2026-12-05T22:29:02.457744"
+    "quando": "2026-12-06T03:25:48.078971"
   }
 }
