@@ -1939,7 +1939,13 @@
       "symbol": "STRK/USDT",
       "amount": 0.171559517050037,
       "prezzo_acquisto": 0.054,
-      "quando": "2026-12-07T02:16:13.176182"
+      "quando": "2026-12-07T02:16:13.176182",
+      "ultimo_prezzo": 0.05449,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.02963653858846499,
+      "prezzo_breakeven_vendita": 0.025436666666666715,
+      "perdita_attuale_pct": 0.91,
+      "ultima_verifica": "2026-12-07T11:54:26.010758"
     }
   ],
   "fear_greed": {
