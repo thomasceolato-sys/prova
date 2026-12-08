@@ -1952,7 +1952,13 @@
       "symbol": "PIEVERSE/USDT",
       "amount": 0.002267139533610286,
       "prezzo_acquisto": 4.1242,
-      "quando": "2026-12-08T01:19:20.531059"
+      "quando": "2026-12-08T01:19:20.531059",
+      "ultimo_prezzo": 4.0978,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.07036563457068616,
+      "prezzo_breakeven_vendita": -4.7551000000000085,
+      "perdita_attuale_pct": -0.64,
+      "ultima_verifica": "2026-12-08T12:07:53.025408"
     }
   ],
   "fear_greed": {
