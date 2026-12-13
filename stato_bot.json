@@ -1965,7 +1965,13 @@
       "symbol": "PONS/USDT",
       "amount": 0.06849684902518184,
       "prezzo_acquisto": 0.15142,
-      "quando": "2026-12-13T03:06:47.463499"
+      "quando": "2026-12-13T03:06:47.463499",
+      "ultimo_prezzo": 0.15012,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.07543073965540828,
+      "prezzo_breakeven_vendita": -0.1842166666666666,
+      "perdita_attuale_pct": -0.86,
+      "ultima_verifica": "2026-12-13T17:40:21.867518"
     }
   ],
   "fear_greed": {
