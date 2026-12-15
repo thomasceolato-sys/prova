@@ -1978,7 +1978,13 @@
       "symbol": "EDEN/USDT",
       "amount": 0.07188540417213547,
       "prezzo_acquisto": 0.13515,
-      "quando": "2026-12-14T07:11:26.921002"
+      "quando": "2026-12-14T07:11:26.921002",
+      "ultimo_prezzo": 0.16027,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.17056133939958584,
+      "prezzo_breakeven_vendita": -0.6006366666666669,
+      "perdita_attuale_pct": 18.59,
+      "ultima_verifica": "2026-12-15T03:38:10.236766"
     }
   ],
   "fear_greed": {
