@@ -2017,7 +2017,13 @@
       "symbol": "JELLYJELLY/USDT",
       "amount": 0.056637303458331754,
       "prezzo_acquisto": 0.0677,
-      "quando": "2026-12-16T20:17:13.335304"
+      "quando": "2026-12-16T20:17:13.335304",
+      "ultimo_prezzo": 0.0675,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.14647224438578416,
+      "prezzo_breakeven_vendita": -0.2173866666666669,
+      "perdita_attuale_pct": -0.3,
+      "ultima_verifica": "2026-12-17T01:30:35.004207"
     }
   ],
   "fear_greed": {
