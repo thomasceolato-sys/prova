@@ -2018,12 +2018,12 @@
       "amount": 0.056637303458331754,
       "prezzo_acquisto": 0.0677,
       "quando": "2026-12-16T20:17:13.335304",
-      "ultimo_prezzo": 0.07362,
+      "ultimo_prezzo": 0.07064,
       "ultimo_trend": 1,
-      "ultimo_momentum": 0.04333603348565201,
-      "prezzo_breakeven_vendita": -0.03071666666666649,
-      "perdita_attuale_pct": 8.74,
-      "ultima_verifica": "2026-12-19T08:23:06.206103"
+      "ultimo_momentum": 0.03457717225983382,
+      "prezzo_breakeven_vendita": -0.003676666666666506,
+      "perdita_attuale_pct": 4.34,
+      "ultima_verifica": "2026-12-19T14:27:47.012679"
     }
   ],
   "fear_greed": {
