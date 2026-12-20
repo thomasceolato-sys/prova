@@ -2043,7 +2043,13 @@
       "symbol": "MMT/USDT",
       "amount": 0.019009198213737935,
       "prezzo_acquisto": 0.16853,
-      "quando": "2026-12-19T21:42:54.312254"
+      "quando": "2026-12-19T21:42:54.312254",
+      "ultimo_prezzo": 0.16488,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.12018673399219008,
+      "prezzo_breakeven_vendita": -0.46116666666666695,
+      "perdita_attuale_pct": -2.17,
+      "ultima_verifica": "2026-12-20T00:03:31.298493"
     }
   ],
   "fear_greed": {
