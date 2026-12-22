@@ -2082,7 +2082,13 @@
       "symbol": "GEN/USDT",
       "amount": 0.052179055525600815,
       "prezzo_acquisto": 0.02959,
-      "quando": "2026-12-22T07:29:05.769903"
+      "quando": "2026-12-22T07:29:05.769903",
+      "ultimo_prezzo": 0.03163,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.10829889088353563,
+      "prezzo_breakeven_vendita": -0.0718733333333334,
+      "perdita_attuale_pct": 6.89,
+      "ultima_verifica": "2026-12-22T15:15:54.475832"
     }
   ],
   "fear_greed": {
