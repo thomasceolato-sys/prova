@@ -2147,7 +2147,13 @@
       "symbol": "SKYAI/USDT",
       "amount": 0.01085268797196141,
       "prezzo_acquisto": 0.11311,
-      "quando": "2026-12-26T17:28:50.184075"
+      "quando": "2026-12-26T17:28:50.184075",
+      "ultimo_prezzo": 0.11558,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.14416842686300718,
+      "prezzo_breakeven_vendita": -0.3405933333333337,
+      "perdita_attuale_pct": 2.18,
+      "ultima_verifica": "2026-12-26T21:02:43.687007"
     }
   ],
   "fear_greed": {
