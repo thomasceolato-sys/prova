@@ -2134,7 +2134,13 @@
       "symbol": "EVAA/USDT",
       "amount": 0.002559314022348142,
       "prezzo_acquisto": 0.4909,
-      "quando": "2026-12-26T05:37:30.695630"
+      "quando": "2026-12-26T05:37:30.695630",
+      "ultimo_prezzo": 0.4801,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.020706468071099503,
+      "prezzo_breakeven_vendita": 0.24463333333333329,
+      "perdita_attuale_pct": -2.2,
+      "ultima_verifica": "2026-12-26T11:57:04.493206"
     }
   ],
   "fear_greed": {
