@@ -2173,7 +2173,13 @@
       "symbol": "MAGMA/USDT",
       "amount": 0.0022085817803584695,
       "prezzo_acquisto": 0.46696,
-      "quando": "2026-12-28T02:40:21.782331"
+      "quando": "2026-12-28T02:40:21.782331",
+      "ultimo_prezzo": 0.64494,
+      "ultimo_trend": 1,
+      "ultimo_momentum": 0.3627255075687596,
+      "prezzo_breakeven_vendita": -3.866889999999999,
+      "perdita_attuale_pct": 38.11,
+      "ultima_verifica": "2026-12-28T10:24:31.337098"
     }
   ],
   "fear_greed": {
