@@ -2187,12 +2187,12 @@
       "amount": 0.06934856952602178,
       "prezzo_acquisto": 0.07544,
       "quando": "2026-12-31T17:11:30.932671",
-      "ultimo_prezzo": 0.08183,
+      "ultimo_prezzo": 0.07808,
       "ultimo_trend": 1,
-      "ultimo_momentum": 0.008866627299899243,
-      "prezzo_breakeven_vendita": 0.05722333333333343,
-      "perdita_attuale_pct": 8.47,
-      "ultima_verifica": "2027-01-01T11:38:59.258111"
+      "ultimo_momentum": 0.007934035005274277,
+      "prezzo_breakeven_vendita": 0.060340000000000296,
+      "perdita_attuale_pct": 3.5,
+      "ultima_verifica": "2027-01-01T19:02:49.875305"
     }
   ],
   "fear_greed": {
